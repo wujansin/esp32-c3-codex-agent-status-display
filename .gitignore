@@ -1,0 +1,6 @@
+.indicator-state/
+__pycache__/
+*.pyc
+.venv/
+hooks.generated.json
+.arduino-build/
